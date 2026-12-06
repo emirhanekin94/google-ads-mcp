@@ -1,0 +1,4 @@
+google-ads
+mcp
+python-dotenv
+google-auth-oauthlib
